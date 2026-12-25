@@ -3,13 +3,13 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Bruk Getnet — Full-Stack Developer, Software Engineer, AI Data Specialist</title>
-<meta name="description" content="Seven years building, scaling and optimizing production web systems — now evaluating the models that write software. The work of Bruk Getnet, full-stack developer and AI data specialist.">
+<title>Bruk Getnet — Senior Full-Stack Software Engineer</title>
+<meta name="description" content="Senior full-stack software engineer with 7+ years building scalable web applications, backend services and customer-facing products, plus LLM benchmark development and AI code evaluation.">
 <meta name="author" content="Bruk Getnet">
 <meta name="theme-color" content="#070708">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Bruk Getnet — Build. Scale. Optimize. Evaluate.">
-<meta property="og:description" content="Seven years building, scaling and optimizing production web systems — now evaluating the models that write software.">
+<meta property="og:description" content="Senior full-stack software engineer with 7+ years building scalable web applications, backend services and customer-facing products, plus LLM benchmark development and AI code evaluation.">
 <meta property="og:image" content="assets/img/portrait-1024.webp">
 <meta name="twitter:card" content="summary_large_image">
 
@@ -21,9 +21,8 @@
 <link rel="preload" as="image" href="assets/img/portrait-1024.webp" imagesrcset="assets/img/portrait-640.webp 640w, assets/img/portrait-1024.webp 1024w" imagesizes="(max-width: 860px) 92vw, 46vw" fetchpriority="high">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,100..900&family=Inter:wght@300..600&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500&display=swap">
 <link rel="stylesheet" href="assets/css/base.css">
-<link rel="stylesheet" href="assets/css/scenes.css">
-<link rel="stylesheet" href="assets/css/chapters.css">
-<link rel="stylesheet" href="assets/css/work.css">
+<link rel="stylesheet" href="assets/css/hero.css">
+<link rel="stylesheet" href="assets/css/sections.css">
 <link rel="stylesheet" href="assets/css/closing.css">
 <script>
   // Set capability flags before first paint so nothing flashes in the wrong state.
@@ -37,7 +36,7 @@
 </head>
 
 <body>
-<a class="skip" href="#doctrine">Skip to content</a>
+<a class="skip" href="#about">Skip to content</a>
 
 <!-- ─────────────────────────────  environment  ───────────────────────────── -->
 <div class="env" aria-hidden="true">
@@ -55,10 +54,10 @@
 
     <div class="nav__right">
       <nav class="nav__links" aria-label="Sections">
-        <a href="#doctrine" data-nav>Story</a>
-        <a href="#career" data-nav>Experience</a>
-        <a href="#projects" data-nav>Projects</a>
         <a href="#about" data-nav>About</a>
+        <a href="#experience" data-nav>Experience</a>
+        <a href="#projects" data-nav>Projects</a>
+        <a href="#skills" data-nav>Skills</a>
         <a href="#contact" data-nav>Contact</a>
       </nav>
 
@@ -80,10 +79,10 @@
 
 <div class="menu" id="menu" hidden>
   <nav aria-label="Sections">
-    <a href="#doctrine">Story</a>
-    <a href="#career">Experience</a>
-    <a href="#projects">Projects</a>
     <a href="#about">About</a>
+    <a href="#experience">Experience</a>
+    <a href="#projects">Projects</a>
+    <a href="#skills">Skills</a>
     <a href="#contact">Contact</a>
   </nav>
   <div class="menu__foot">
@@ -112,7 +111,7 @@
         </p>
 
         <div class="hero__words" data-hero-words>
-          <h1 class="u-sr">Bruk Getnet — Full-Stack Developer, Software Engineer, AI Data Specialist</h1>
+          <h1 class="u-sr">Bruk Getnet — Senior Full-Stack Software Engineer</h1>
           <span class="hero__word" data-split data-word="0">Build</span>
           <span class="hero__word" data-split data-word="1">Scale</span>
           <span class="hero__word" data-split data-word="2">Optimize</span>
@@ -122,8 +121,7 @@
         <div class="hero__id" data-hero-id>
           <p class="hero__name" data-split-lines>Bruk<br>Getnet</p>
           <ul class="hero__roles">
-            <li>Full-Stack Developer</li>
-            <li>Software Engineer</li>
+            <li>Senior Full-Stack Software Engineer</li>
             <li>AI Data Specialist</li>
           </ul>
         </div>
@@ -133,708 +131,179 @@
     </div>
   </section>
 
-  <!-- ══════════════ 02 · DOCTRINE — statements + headline metrics ══════════════ -->
-  <section class="scene doctrine" id="doctrine" data-scene data-bg="#0C0C0E" data-ink="#F2F1EE" data-locator="Thesis" data-locator-num="02" aria-label="What I do">
-    <div class="doctrine__track" data-track="doctrine">
-
-      <!-- tone markers: the environment moves from night to daylight across the thesis -->
-      <span class="tone" data-bg="#111114" data-ink="#EFEEEB" style="top:22%"></span>
-      <span class="tone" data-bg="#1A1A1D" data-ink="#EDECE8" style="top:44%"></span>
-      <span class="tone" data-bg="#E9E6DF" data-ink="#121213" style="top:66%"></span>
-      <span class="tone" data-bg="#FBFAF7" data-ink="#0D0D0E" style="top:86%"></span>
-
-      <div class="doctrine__stage">
-        <ol class="doctrine__list">
-
-          <li class="stmt" data-stmt="0">
-            <p class="stmt__lead">I build systems.</p>
-            <div class="stmt__data">
-              <span class="stmt__num"><b data-count data-from="21000" data-to="50000" data-format="int">50,000</b><em>+</em></span>
-              <span class="stmt__label">active users on a real-time collaborative editor, grown from 21,000</span>
-            </div>
-          </li>
-
-          <li class="stmt" data-stmt="1">
-            <p class="stmt__lead">I scale them.</p>
-            <div class="stmt__data">
-              <span class="stmt__num"><b data-count data-from="0" data-to="500" data-format="int">500</b><em>K+</em></span>
-              <span class="stmt__label">API requests a day across containerized Node.js services</span>
-            </div>
-          </li>
-
-          <li class="stmt" data-stmt="2">
-            <p class="stmt__lead">I optimize them.</p>
-            <div class="stmt__data">
-              <span class="stmt__num"><em>&lt;</em><b data-count data-from="900" data-to="100" data-format="int">100</b><em>ms</em></span>
-              <span class="stmt__label">response latency held under load</span>
-            </div>
-          </li>
-
-          <li class="stmt" data-stmt="3">
-            <p class="stmt__lead">Now I evaluate them.</p>
-            <div class="stmt__data">
-              <span class="stmt__num stmt__num--word">Thousands</span>
-              <span class="stmt__label">of model responses reviewed and ranked against structured rubrics</span>
-            </div>
-          </li>
-
-        </ol>
-
-        <div class="doctrine__rail" aria-hidden="true">
-          <i data-doctrine-rail></i>
-        </div>
-      </div>
-    </div>
+  <!-- ══════════════ 02 · SUMMARY ══════════════ -->
+  <section class="scene sec about" id="about" data-scene data-bg="#FBFAF7" data-ink="#0D0D0E" data-locator="About" data-locator-num="02" aria-label="About">
+    <p class="about__lede">Senior full-stack engineer with 7+ years building scalable web applications, backend services and customer-facing products.</p>
+    <p class="about__more">Strong in real-time application architecture, system integration and performance optimization, with additional experience in LLM benchmark development, AI code evaluation and automated software validation.</p>
   </section>
 
-  <!-- ══════════════ 03 · CAREER INDEX ══════════════ -->
-  <section class="scene index" id="career" data-scene data-bg="#FBFAF7" data-ink="#0D0D0E" data-locator="Career" data-locator-num="03" aria-label="Career overview">
-    <div class="index__head">
-      <p class="eyebrow">Seven years, four chapters</p>
-      <h2 class="index__title" data-reveal-lines>
-        <span>From writing the</span>
-        <span>software to judging</span>
-        <span>the software that writes.</span>
-      </h2>
-    </div>
-
-    <ol class="index__list" data-track="index">
-      <li class="index__row" data-index-row>
-        <span class="index__no">I</span>
-        <a class="index__co" href="#camunda"><span>Camunda</span><small>GmbH · Cawemo</small></a>
-        <span class="index__role">Mid-Level → Senior Frontend Engineer</span>
-        <span class="index__yrs"><b>2019</b><i></i><b>2022</b></span>
+  <!-- ══════════════ 03 · EXPERIENCE + EDUCATION ══════════════ -->
+  <section class="scene sec" id="experience" data-scene data-bg="#FBFAF7" data-ink="#0D0D0E" data-locator="Experience" data-locator-num="03" aria-labelledby="exp-h">
+    <header class="sec__head">
+      <h2 class="sec__title" id="exp-h" data-reveal-lines><span>Experience</span></h2>
+      <button class="roles__all" type="button" data-roles-all hidden>Expand all</button>
+    </header>
+    <div class="role__row roles__axis" aria-hidden="true"><span></span><span class="yrs"><i>2018</i><i>2019</i><i>2020</i><i>2021</i><i>2022</i><i>2023</i><i>2024</i><i>2025</i><i>2026</i></span></div>
+    <ol class="roles" data-roles>
+      <li>
+        <details class="role" open>
+          <summary class="role__row">
+            <span class="role__who"><span class="role__co" role="heading" aria-level="3">AfterQuery</span><span class="role__title">AI Data Specialist</span></span>
+            <span class="yrs" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i class="is-on" style="--i:0"></i></span>
+            <span class="role__dates">Jan 2026 – Jul 2026</span>
+            <span class="role__mark" aria-hidden="true"></span>
+          </summary>
+          <div class="role__body">
+            <p class="role__note">Project Pluto and Project Silver</p>
+            <ul>
+              <li>Developed programming tasks and technical prompts designed to evaluate AI coding capabilities.</li>
+              <li>Produced reference implementations, test cases and evaluation rubrics for coding benchmarks.</li>
+              <li>Validated AI-generated code in Docker-based environments, assessing execution behavior, correctness and edge cases.</li>
+              <li>Evaluated solutions across Python, Java and C++, identifying implementation defects and technical reasoning gaps.</li>
+              <li>Supported structured evaluation workflows for Claude Sonnet and Claude Opus through code review and quality assessment.</li>
+            </ul>
+          </div>
+        </details>
       </li>
-      <li class="index__row" data-index-row>
-        <span class="index__no">II</span>
-        <a class="index__co" href="#expedia"><span>Expedia Group</span><small></small></a>
-        <span class="index__role">Full-Stack Developer</span>
-        <span class="index__yrs"><b>2023</b><i></i><b>2025</b></span>
+      <li>
+        <details class="role">
+          <summary class="role__row">
+            <span class="role__who"><span class="role__co" role="heading" aria-level="3">Revelo</span><span class="role__title">LLM Training &amp; Evaluation Specialist</span></span>
+            <span class="yrs" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i class="is-on" style="--i:0"></i><i class="is-on" style="--i:1"></i></span>
+            <span class="role__dates">2025 – 2026</span>
+            <span class="role__mark" aria-hidden="true"></span>
+          </summary>
+          <div class="role__body">
+            <p class="role__note"></p>
+            <ul>
+              <li>Generated technical benchmarks and coding challenges to evaluate large language model capabilities across software engineering domains.</li>
+              <li>Created coding prompts, reference solutions, test cases and evaluation rubrics for structured model assessment.</li>
+              <li>Evaluated AI-generated responses and code for correctness, reasoning quality, edge cases and instruction adherence.</li>
+              <li>Assessed solutions across Python, Java and C++, providing structured feedback on implementation quality and technical accuracy.</li>
+              <li>Contributed to model evaluation and quality assurance through comparative response analysis and systematic error identification.</li>
+            </ul>
+          </div>
+        </details>
       </li>
-      <li class="index__row" data-index-row>
-        <span class="index__no">III</span>
-        <a class="index__co" href="#revelo"><span>Revelo</span><small></small></a>
-        <span class="index__role">LLM Training &amp; Evaluation</span>
-        <span class="index__yrs"><b>2025</b><i></i><b>Now</b></span>
+      <li>
+        <details class="role">
+          <summary class="role__row">
+            <span class="role__who"><span class="role__co" role="heading" aria-level="3">Expedia Group</span><span class="role__title">Senior Full-Stack Developer</span></span>
+            <span class="yrs" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i class="is-on" style="--i:0"></i><i class="is-on" style="--i:1"></i><i class="is-on" style="--i:2"></i><i></i></span>
+            <span class="role__dates">2023 – 2025</span>
+            <span class="role__mark" aria-hidden="true"></span>
+          </summary>
+          <div class="role__body">
+            <p class="role__note"></p>
+            <ul>
+              <li>Developed and enhanced traveler-facing web applications, delivering customer-facing features in collaboration with product and UX teams.</li>
+              <li>Built and maintained Node.js microservices and REST/GraphQL APIs to support scalable application functionality.</li>
+              <li>Worked across frontend and backend components, integrating services and improving functionality, reliability and maintainability.</li>
+              <li>Collaborated with cross-functional teams to deliver product enhancements and resolve full-stack engineering issues.</li>
+            </ul>
+          </div>
+        </details>
       </li>
-      <li class="index__row" data-index-row>
-        <span class="index__no">IV</span>
-        <a class="index__co" href="#afterquery"><span>AfterQuery</span><small></small></a>
-        <span class="index__role">AI Data Specialist</span>
-        <span class="index__yrs"><b>2026</b><i></i><b>2026</b></span>
+      <li>
+        <details class="role">
+          <summary class="role__row">
+            <span class="role__who"><span class="role__co" role="heading" aria-level="3">Addis Credit and Savings Institution</span><span class="role__title">IT Support Specialist, part-time</span></span>
+            <span class="yrs" aria-hidden="true"><i></i><i></i><i></i><i class="is-on" style="--i:0"></i><i class="is-on" style="--i:1"></i><i class="is-on" style="--i:2"></i><i></i><i></i><i></i></span>
+            <span class="role__dates">2021 – 2023</span>
+            <span class="role__mark" aria-hidden="true"></span>
+          </summary>
+          <div class="role__body">
+            <p class="role__note">Remote</p>
+            <ul>
+              <li>Provided technical support and troubleshooting across Windows, Linux and macOS environments.</li>
+              <li>Diagnosed network connectivity and infrastructure issues involving TCP/IP, DNS, DHCP and routing.</li>
+              <li>Resolved technical incidents, supported user access and system configurations, and maintained technical documentation.</li>
+            </ul>
+          </div>
+        </details>
       </li>
-      <span class="index__line" aria-hidden="true"><i data-index-line></i></span>
+      <li>
+        <details class="role">
+          <summary class="role__row">
+            <span class="role__who"><span class="role__co" role="heading" aria-level="3">Camunda GmbH</span><span class="role__title">Full-Stack Engineer</span></span>
+            <span class="yrs" aria-hidden="true"><i></i><i class="is-on" style="--i:0"></i><i class="is-on" style="--i:1"></i><i class="is-on" style="--i:2"></i><i class="is-on" style="--i:3"></i><i></i><i></i><i></i><i></i></span>
+            <span class="role__dates">2019 – Feb 2022</span>
+            <span class="role__mark" aria-hidden="true"></span>
+          </summary>
+          <div class="role__body">
+            <p class="role__note">Product: Cawemo</p>
+            <ul>
+              <li>Developed and maintained product features for Cawemo, a collaborative workflow and diagramming platform.</li>
+              <li>Built interactive frontend experiences using React, TypeScript and MobX.</li>
+              <li>Integrated frontend functionality with Java/Spring Boot APIs supporting authentication, permissions, version history and PostgreSQL persistence.</li>
+              <li>Integrated with Node.js and WebSockets services to support real-time collaborative sessions, including synchronized diagram edits and cursor movements.</li>
+              <li>Contributed to application debugging, performance improvements and code quality across the product.</li>
+            </ul>
+          </div>
+        </details>
+      </li>
+      <li>
+        <div class="role role--edu">
+          <div class="role__row">
+            <span class="role__who"><span class="role__co" role="heading" aria-level="3">Addis Ababa Science and Technology University</span><span class="role__title">BSc in Software Engineering</span></span>
+            <span class="yrs" aria-hidden="true"><i class="is-on" style="--i:0"></i><i class="is-on" style="--i:1"></i><i class="is-on" style="--i:2"></i><i class="is-on" style="--i:3"></i><i class="is-on" style="--i:4"></i><i class="is-on" style="--i:5"></i><i></i><i></i><i></i></span>
+            <span class="role__dates">2018 – 2023</span>
+          </div>
+        </div>
+      </li>
     </ol>
   </section>
 
-  <!-- ══════════════ 04 · CHAPTER I — CAMUNDA ══════════════ -->
-  <article class="scene chapter chapter--camunda" id="camunda" data-scene data-bg="#EFEDE7" data-ink="#121214" data-locator="Camunda" data-locator-num="04" aria-labelledby="camunda-h">
-    <header class="chapter__head" data-track="camundaHead">
-      <p class="chapter__no">Chapter I</p>
-      <h2 class="chapter__co" id="camunda-h" data-chapter-title>Camunda</h2>
-      <div class="chapter__meta">
-        <p><span>Cawemo — BPMN diagram editor, SaaS</span><span>2019 — 2022</span></p>
-        <p><span>Mid-Level → Senior Frontend Engineer</span><span>Berlin, remote</span></p>
-      </div>
-      <p class="chapter__thesis">
-        A drawing surface where dozens of people edit the same diagram at the same moment,
-        and none of their edits are allowed to disappear.
-      </p>
+  <!-- ══════════════ 04 · PROJECTS ══════════════ -->
+  <section class="scene sec" id="projects" data-scene data-bg="#101012" data-ink="#F0EFEC" data-locator="Projects" data-locator-num="04" aria-labelledby="proj-h">
+    <header class="sec__head">
+      <h2 class="sec__title" id="proj-h" data-reveal-lines><span>Projects</span></h2>
     </header>
 
-    <!-- growth: the number climbs as you scroll -->
-    <div class="growth" data-track="growth">
-      <div class="growth__stage">
-        <p class="growth__from">Started at <b>21,000</b> active users</p>
-        <p class="growth__big"><b data-count data-from="21000" data-to="50000" data-format="int">50,000</b><em>+</em></p>
-        <p class="growth__cap">active users across enterprise customers</p>
-        <div class="growth__bars" aria-hidden="true" data-growth-bars></div>
+    <div class="feat">
+      <div class="feat__text">
+        <h3 class="feat__name">Client Auction &amp; Bidding Platform</h3>
+        <p class="feat__meta">Full-Stack Developer. Completed and delivered.</p>
+        <ul class="feat__list">
+          <li>Multi-platform auction and bidding system in React Native, React, Node.js, Supabase and PostgreSQL.</li>
+          <li>Lowest-unique-bid logic, auction round management and live bidding status.</li>
+          <li>Chapa payments, supporting Telebirr and CBE Birr.</li>
+          <li>Participant registration, OTP verification and administrative functionality.</li>
+        </ul>
+      </div>
+
+      <!-- a playable version of the platform's core rule -->
+      <div class="bid" data-bid hidden>
+        <p class="bid__rule" id="bid-rule">The lowest bid nobody else made wins. Place yours.</p>
+        <div class="bid__board" role="group" aria-labelledby="bid-rule" data-bid-board></div>
+        <p class="bid__out" role="status" data-bid-out>14 simulated bidders are waiting.</p>
       </div>
     </div>
 
-    <!-- collaboration: conceptual illustration -->
-    <div class="collab" data-track="collab">
-      <div class="collab__stage">
-        <div class="collab__text">
-          <h3 class="h-mid" data-reveal-lines><span>Real-time</span><span>collaboration</span></h3>
-          <p class="body">
-            Collaborative editing built in React.js with MobX state management, resolving simultaneous
-            edits through WebSocket-based conflict resolution algorithms so multiple people could work on
-            one diagram without data inconsistencies.
-          </p>
-          <p class="body">
-            The <code>bpmn-js</code> editor was integrated with custom extensions for BPMN 2.0 model
-            rendering, validation and serialization, tuned to stay responsive on diagrams of 1,000+ nodes.
-          </p>
-          <ul class="chips">
-            <li>React.js</li><li>MobX</li><li>WebSockets</li><li>bpmn-js</li><li>BPMN 2.0</li>
-          </ul>
-        </div>
-
-        <figure class="collab__vis">
-          <svg viewBox="0 0 520 330" role="img" aria-label="Conceptual illustration: three people editing one diagram simultaneously, with an edit conflict being resolved." data-collab-svg>
-            <g class="cv__wires" fill="none" stroke-width="1.25">
-              <path d="M96 120 H168" data-cv-wire></path>
-              <path d="M232 120 H288" data-cv-wire></path>
-              <path d="M320 104 L370 68 H424" data-cv-wire></path>
-              <path d="M320 136 L370 172 H424" data-cv-wire></path>
-              <path d="M200 148 V212 H370 V190" data-cv-wire></path>
-            </g>
-            <g class="cv__nodes">
-              <circle cx="80" cy="120" r="15" data-cv-node></circle>
-              <rect x="168" y="98" width="64" height="44" rx="7" data-cv-node></rect>
-              <rect x="424" y="46" width="64" height="44" rx="7" data-cv-node></rect>
-              <rect x="424" y="150" width="64" height="44" rx="7" data-cv-node></rect>
-              <path d="M304 120 L320 104 L336 120 L320 136 Z" data-cv-node></path>
-              <rect x="336" y="190" width="68" height="44" rx="7" data-cv-node data-cv-contested></rect>
-            </g>
-            <g class="cv__peers">
-              <g data-cv-peer="0"><path d="M0 0 L0 15 L4.4 11.2 L7 17 L10 15.6 L7.4 9.9 L13 9.5 Z"></path><text x="15" y="16">AK</text></g>
-              <g data-cv-peer="1"><path d="M0 0 L0 15 L4.4 11.2 L7 17 L10 15.6 L7.4 9.9 L13 9.5 Z"></path><text x="15" y="16">MR</text></g>
-              <g data-cv-peer="2"><path d="M0 0 L0 15 L4.4 11.2 L7 17 L10 15.6 L7.4 9.9 L13 9.5 Z"></path><text x="15" y="16">JD</text></g>
-            </g>
-          </svg>
-          <figcaption>
-            <span class="tag" data-collab-state>Three editors · one document</span>
-            Conceptual illustration of the collaborative editing problem. Not a product screenshot.
-          </figcaption>
-        </figure>
-      </div>
-    </div>
-
-    <!-- modernization -->
-    <div class="modern" data-track="modern">
-      <div class="modern__split">
-        <div class="modern__bar">
-          <p class="modern__pct"><b data-count data-from="0" data-to="50" data-format="int">50</b><i>%</i>
-            <span>of the codebase, migrated</span></p>
-          <div class="modern__cells" aria-hidden="true" data-modern-cells></div>
-        </div>
-        <div class="modern__text">
-          <h3 class="h-mid">Half the codebase, moved to TypeScript</h3>
-          <p class="body">
-            A comprehensive refactor of a mature product: 50% of the codebase migrated to TypeScript,
-            with Storybook component documentation and DevTools set up alongside it to shorten onboarding
-            for new engineers.
-          </p>
-          <div class="modern__outcomes">
-            <p><b data-count data-from="0" data-to="35" data-format="int">35</b><em>%</em><span>fewer bug incidents</span></p>
-            <p><b data-count data-from="0" data-to="40" data-format="int">40</b><em>%</em><span>developer productivity gain</span></p>
-          </div>
-        </div>
-      </div>
-    </div>
-
-    <!-- the record -->
-    <div class="record" data-track="record">
-      <p class="record__head">The record at Camunda</p>
-      <dl class="record__grid">
-        <div data-record-item>
-          <dt><b data-count data-from="0" data-to="6" data-format="int">6</b></dt>
-          <dd>major releases shipped, v1.4 — v1.9.0</dd>
-        </div>
-        <div data-record-item>
-          <dt><b data-count data-from="0" data-to="0" data-format="int">0</b></dt>
-          <dd>critical production incidents</dd>
-        </div>
-        <div data-record-item>
-          <dt><b data-count data-from="0" data-to="95" data-format="int">95</b><em>%+</em></dt>
-          <dd>test coverage, Jest and React Testing Library</dd>
-        </div>
-        <div data-record-item>
-          <dt><b data-count data-from="0" data-to="2" data-format="int">2</b></dt>
-          <dd>junior engineers mentored — both promoted to mid-level</dd>
-        </div>
-      </dl>
-    </div>
-  </article>
-
-  <!-- ══════════════ 05 · PERFORMANCE (dark) ══════════════ -->
-  <section class="scene perf" data-scene data-bg="#0A0A0B" data-ink="#F0EFEC" data-locator="Optimize" data-locator-num="05" aria-label="Performance work at Camunda">
-    <div class="perf__track" data-track="perf">
-      <div class="perf__stage">
-        <h2 class="perf__title" data-perf-title>Every kilobyte<br>had to justify itself.</h2>
-
-        <div class="perf__gauges">
-          <div class="gauge" data-gauge>
-            <p class="gauge__label">JavaScript bundle</p>
-            <p class="gauge__val"><b data-count data-from="2.8" data-to="1.9" data-format="dec1">1.9</b><em>MB</em></p>
-            <div class="gauge__track" aria-hidden="true"><i data-gauge-fill data-min="0.68"></i></div>
-            <ol class="gauge__steps" aria-hidden="true">
-              <li>2.8</li><li>2.4</li><li>2.1</li><li>1.9</li>
-            </ol>
-            <p class="gauge__delta">2.8MB <i>→</i> 1.9MB</p>
-          </div>
-
-          <div class="gauge" data-gauge>
-            <p class="gauge__label">Initial load</p>
-            <p class="gauge__val"><b data-count data-from="4.5" data-to="1.2" data-format="dec1">1.2</b><em>s</em></p>
-            <div class="gauge__track" aria-hidden="true"><i data-gauge-fill data-min="0.27"></i></div>
-            <ol class="gauge__steps" aria-hidden="true">
-              <li>4.5</li><li>3.3</li><li>2.1</li><li>1.2</li>
-            </ol>
-            <p class="gauge__delta">4.5s <i>→</i> 1.2s</p>
-          </div>
-        </div>
-
-        <p class="perf__how">
-          Achieved through code splitting, lazy loading and MobX optimization.
-          <span>Intermediate values are illustrative of the direction of travel; the start and end figures are the measured ones.</span>
-        </p>
-      </div>
-    </div>
+    <ul class="more">
+      <li><h3>AI Code Debugging Assistant</h3><p>Python, OpenAI API, React, FastAPI</p></li>
+      <li><h3>Distributed Web Vulnerability Scanner</h3><p>Python, Node.js, Docker</p></li>
+      <li><h3>Real-Time Trading Dashboard</h3><p>React, Node.js, WebSockets, Redis</p></li>
+    </ul>
   </section>
 
-  <!-- ══════════════ 06 · CHAPTER II — EXPEDIA ══════════════ -->
-  <article class="scene chapter chapter--expedia" id="expedia" data-scene data-bg="#0E1012" data-ink="#EFEFEC" data-locator="Expedia" data-locator-num="06" aria-labelledby="expedia-h">
-    <header class="chapter__head" data-track="expediaHead">
-      <p class="chapter__no">Chapter II</p>
-      <h2 class="chapter__co" id="expedia-h" data-chapter-title>Expedia Group</h2>
-      <div class="chapter__meta">
-        <p><span>Travel platform, global scale</span><span>2023 — 2025</span></p>
-        <p><span>Full-Stack Developer</span><span>Distributed systems</span></p>
-      </div>
-      <p class="chapter__thesis">
-        The unit of work stopped being a component and became a request —
-        one of half a million a day, each expected back in under a tenth of a second.
-      </p>
+  <!-- ══════════════ 05 · SKILLS ══════════════ -->
+  <section class="scene sec" id="skills" data-scene data-bg="#F5F4F0" data-ink="#111112" data-locator="Skills" data-locator-num="05" aria-labelledby="skills-h">
+    <header class="sec__head">
+      <h2 class="sec__title" id="skills-h" data-reveal-lines><span>Skills</span></h2>
     </header>
-
-    <!-- architecture assembly -->
-    <div class="arch" data-track="arch">
-      <div class="arch__stage">
-        <p class="arch__caption">Conceptual representation of the technologies described below — not any employer's internal architecture.</p>
-        <div class="arch__flow" data-arch-flow>
-          <div class="arch__node" data-arch-node><span class="arch__k">Request</span><span class="arch__v">Client, global</span></div>
-          <div class="arch__node" data-arch-node><span class="arch__k">Edge</span><span class="arch__v">Load balancing</span></div>
-          <div class="arch__node" data-arch-node><span class="arch__k">API</span><span class="arch__v">REST · GraphQL</span></div>
-          <div class="arch__node" data-arch-node><span class="arch__k">Auth</span><span class="arch__v">OAuth2 · JWT · RBAC</span></div>
-          <div class="arch__node" data-arch-node><span class="arch__k">Service</span><span class="arch__v">Node.js microservice</span></div>
-          <div class="arch__node" data-arch-node><span class="arch__k">Container</span><span class="arch__v">Docker image</span></div>
-          <div class="arch__node" data-arch-node><span class="arch__k">Orchestration</span><span class="arch__v">Kubernetes</span></div>
-          <div class="arch__node" data-arch-node><span class="arch__k">Data</span><span class="arch__v">PostgreSQL · Redis</span></div>
-          <div class="arch__node" data-arch-node><span class="arch__k">Response</span><span class="arch__v">&lt;100ms</span></div>
-          <i class="arch__packet" aria-hidden="true" data-arch-packet></i>
-          <i class="arch__spine" aria-hidden="true"><b data-arch-spine></b></i>
-        </div>
-        <p class="arch__counter" aria-hidden="true">
-          <span data-arch-stage>Request received</span>
-        </p>
-      </div>
-    </div>
-
-    <!-- throughput figures -->
-    <div class="figs" data-track="figs">
-      <div class="fig" data-fig>
-        <p class="fig__n"><b data-count data-from="0" data-to="500" data-format="int">500</b><em>K+</em></p>
-        <p class="fig__l">API requests handled per day</p>
-      </div>
-      <div class="fig" data-fig>
-        <p class="fig__n"><em>&lt;</em><b data-count data-from="400" data-to="100" data-format="int">100</b><em>ms</em></p>
-        <p class="fig__l">latency, sustained</p>
-      </div>
-      <div class="fig" data-fig>
-        <p class="fig__n"><b data-count data-from="0" data-to="60" data-format="int">60</b><em>%</em></p>
-        <p class="fig__l">reduction in deployment time</p>
-      </div>
-    </div>
-
-    <div class="pillars">
-      <div class="pillar" data-pillar>
-        <h3>Pipelines</h3>
-        <p>Automated CI/CD with Docker and GitHub Actions, cutting deployment time by 60% and making releases routine rather than eventful.</p>
-        <ul class="chips"><li>Docker</li><li>GitHub Actions</li><li>Kubernetes</li><li>Load balancing</li></ul>
-      </div>
-      <div class="pillar" data-pillar>
-        <h3>Access</h3>
-        <p>Enterprise authentication with OAuth2 and JWT plus role-based access control, securing multi-tenant access to user accounts.</p>
-        <ul class="chips"><li>OAuth2</li><li>JWT</li><li>RBAC</li><li>Multi-tenant</li></ul>
-      </div>
-      <div class="pillar" data-pillar>
-        <h3>Product</h3>
-        <p>Worked with product, UX and stakeholders to take data-driven customer-facing features from idea to global launch, adopted by millions of users.</p>
-        <ul class="chips"><li>REST</li><li>GraphQL</li><li>Internal tooling</li><li>Automation</li></ul>
-      </div>
-    </div>
-  </article>
-
-  <!-- ══════════════ 07 · THE SHIFT ══════════════ -->
-  <section class="scene shift" data-scene data-bg="#050506" data-ink="#EDECE9" data-locator="The Shift" data-locator-num="07" aria-label="The shift from building systems to evaluating them">
-    <div class="shift__track" data-track="shift">
-      <span class="tone" data-bg="#07070A" data-ink="#EAE9E6" style="top:30%"></span>
-      <span class="tone" data-bg="#4A4844" data-ink="#F3F2EF" style="top:56%"></span>
-      <span class="tone" data-bg="#F3F1EC" data-ink="#111112" style="top:74%"></span>
-
-      <div class="shift__stage">
-        <p class="shift__line shift__line--a" data-shift-a>I spent seven years building systems.</p>
-
-        <div class="shift__doc" data-shift-doc aria-hidden="true">
-          <div class="doc__rows" data-doc-rows>
-            <p data-doc-row><span class="doc__i">01</span><span class="doc__c" data-doc-cell="0">function resolveConflict(local, remote) {</span></p>
-            <p data-doc-row><span class="doc__i">02</span><span class="doc__c" data-doc-cell="1">  const base = merge(local.ops, remote.ops);</span></p>
-            <p data-doc-row><span class="doc__i">03</span><span class="doc__c" data-doc-cell="2">  return rebase(base, document.revision);</span></p>
-            <p data-doc-row><span class="doc__i">04</span><span class="doc__c" data-doc-cell="3">}</span></p>
-            <p data-doc-row><span class="doc__i">05</span><span class="doc__c" data-doc-cell="4">assert(noDataLoss(document));</span></p>
-            <p data-doc-row><span class="doc__i">06</span><span class="doc__c" data-doc-cell="5">ship(release: "v1.9.0");</span></p>
-          </div>
-          <p class="doc__label" data-doc-label>Source</p>
-        </div>
-
-        <p class="shift__line shift__line--b" data-shift-b>Now I study how systems behave.</p>
-      </div>
-    </div>
+    <dl class="skills">
+      <div><dt>Frontend</dt><dd>React, Next.js, TypeScript, JavaScript, Angular, HTML5, CSS3, Tailwind CSS, Redux, Webpack</dd></div>
+      <div><dt>Backend</dt><dd>Node.js, Express.js, Python, Java, Spring Boot, PHP, Go</dd></div>
+      <div><dt>API &amp; Architecture</dt><dd>REST APIs, GraphQL, WebSockets, Microservices, Distributed Systems, System Design</dd></div>
+      <div><dt>Databases</dt><dd>PostgreSQL, MySQL, MongoDB, Redis</dd></div>
+      <div><dt>Cloud &amp; DevOps</dt><dd>AWS, Docker, Kubernetes, CI/CD, GitHub Actions, Infrastructure as Code</dd></div>
+      <div><dt>Testing &amp; Engineering</dt><dd>Jest, Cypress, Postman, Git, Linux, Automated Testing, Code Review, Agile/Scrum</dd></div>
+    </dl>
   </section>
 
-  <!-- ══════════════ 08 · CHAPTER III — REVELO ══════════════ -->
-  <article class="scene chapter chapter--revelo" id="revelo" data-scene data-bg="#F3F1EC" data-ink="#111112" data-locator="Revelo" data-locator-num="08" aria-labelledby="revelo-h">
-    <header class="chapter__head" data-track="reveloHead">
-      <p class="chapter__no">Chapter III</p>
-      <h2 class="chapter__co" id="revelo-h" data-chapter-title>Revelo</h2>
-      <div class="chapter__meta">
-        <p><span>LLM training &amp; evaluation</span><span>2025 — Present</span></p>
-        <p><span>Expert feedback for frontier models</span><span>RLHF datasets</span></p>
-      </div>
-      <p class="chapter__thesis">
-        Models are trained on judgement. Someone has to supply the judgement —
-        at volume, with consistency, and with technical reasoning attached.
-      </p>
-    </header>
-
-    <div class="eval" data-track="eval">
-      <div class="eval__stage">
-        <p class="eval__prompt">
-          <span>One prompt</span>
-          Two candidate answers, read line by line, then ranked against the same criteria.
-        </p>
-
-        <div class="eval__pair">
-          <article class="cand" data-cand="0">
-            <p class="cand__id">Response A</p>
-            <div class="cand__stream" data-stream>
-              <i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i>
-            </div>
-            <p class="cand__score"><b data-cand-score>—</b><span>rubric score</span></p>
-          </article>
-          <article class="cand" data-cand="1">
-            <p class="cand__id">Response B</p>
-            <div class="cand__stream" data-stream>
-              <i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i>
-            </div>
-            <p class="cand__score"><b data-cand-score>—</b><span>rubric score</span></p>
-          </article>
-          <p class="eval__verdict" data-verdict>Preference recorded</p>
-        </div>
-
-        <div class="rubric">
-          <p class="rubric__head">Structured scoring rubric</p>
-          <ul class="rubric__rows">
-            <li data-rubric-row><span>Technical correctness</span><i><b data-rubric-fill></b></i></li>
-            <li data-rubric-row><span>Reasoning quality</span><i><b data-rubric-fill></b></i></li>
-            <li data-rubric-row><span>Completeness</span><i><b data-rubric-fill></b></i></li>
-            <li data-rubric-row><span>Instruction adherence</span><i><b data-rubric-fill></b></i></li>
-          </ul>
-          <p class="rubric__note">Illustrative rubric structure — criteria vary by project and domain.</p>
-        </div>
-      </div>
-    </div>
-
-    <div class="narr">
-      <div class="narr__col" data-narr>
-        <h3>Volume with consistency</h3>
-        <p>Evaluated and ranked thousands of AI-generated responses across diverse technical domains using structured scoring rubrics, maintaining consistency under high-volume demands.</p>
-      </div>
-      <div class="narr__col" data-narr>
-        <h3>The pipeline behind it</h3>
-        <p>Built and optimized manual and semi-automated sourcing and review pipelines — identifying, onboarding and managing contributions from technical experts, with detailed technical reasoning and corrective feedback feeding directly into RLHF datasets.</p>
-      </div>
-      <div class="narr__col" data-narr>
-        <h3>Reading the failures</h3>
-        <p>Analyzed response quality patterns, identified gaps in model performance and supplied high-signal data that improved training methodologies, working alongside AI research teams.</p>
-      </div>
-    </div>
-  </article>
-
-  <!-- ══════════════ 09 · CHAPTER IV — AFTERQUERY ══════════════ -->
-  <article class="scene chapter chapter--aq" id="afterquery" data-scene data-bg="#E7E5DE" data-ink="#101011" data-locator="AfterQuery" data-locator-num="09" aria-labelledby="aq-h">
-    <header class="chapter__head" data-track="aqHead">
-      <p class="chapter__no">Chapter IV</p>
-      <h2 class="chapter__co" id="aq-h" data-chapter-title>AfterQuery</h2>
-      <div class="chapter__meta">
-        <p><span>Advanced LLM development &amp; evaluation</span><span>Jan 2026 — Jul 2026</span></p>
-        <p><span>AI Data Specialist</span><span>Sonnet · Opus</span></p>
-      </div>
-      <p class="chapter__thesis">
-        Build. Scale. Optimize. Evaluate. This is where the four verbs meet:
-        an engineer's reading of what a model got wrong, written down so it can be fixed.
-      </p>
-    </header>
-
-    <div class="aq" data-track="aq">
-      <div class="aq__stage">
-        <ol class="aq__chain">
-          <li data-aq-step>
-            <span class="aq__no">01</span>
-            <h3>Prompt</h3>
-            <p>Designed and validated high-quality prompts across software engineering and technical domains.</p>
-          </li>
-          <li data-aq-step>
-            <span class="aq__no">02</span>
-            <h3>Reference answer</h3>
-            <p>Authored the answer the model should have been able to produce, so scoring had a ground truth.</p>
-          </li>
-          <li data-aq-step>
-            <span class="aq__no">03</span>
-            <h3>Rubric</h3>
-            <p>Built evaluation rubrics covering factual accuracy, reasoning quality, code correctness and instruction adherence.</p>
-          </li>
-          <li data-aq-step>
-            <span class="aq__no">04</span>
-            <h3>Review</h3>
-            <p>Reviewed model responses against those criteria across multiple projects, including Project Pluto and Project Silver.</p>
-          </li>
-          <li data-aq-step>
-            <span class="aq__no">05</span>
-            <h3>Failure pattern</h3>
-            <p>Identified weaknesses, documented recurring failure patterns and returned actionable feedback to improve model performance.</p>
-          </li>
-        </ol>
-
-        <aside class="aq__panel" data-aq-panel>
-          <p class="aq__panel-head"><span data-aq-panel-title>Evaluation record</span><span class="tag">Illustrative structure</span></p>
-          <dl class="aq__kv">
-            <div><dt>Domain</dt><dd>Software engineering</dd></div>
-            <div><dt>Models</dt><dd>Sonnet, Opus</dd></div>
-            <div><dt>Projects</dt><dd>Project Pluto, Project Silver</dd></div>
-            <div><dt>Method</dt><dd>Annotation · QA · preference ranking</dd></div>
-            <div><dt>Output</dt><dd>Benchmarking &amp; training signal</dd></div>
-          </dl>
-          <div class="aq__dims">
-            <p data-aq-dim><span>Factual accuracy</span><i></i></p>
-            <p data-aq-dim><span>Reasoning quality</span><i></i></p>
-            <p data-aq-dim><span>Code correctness</span><i></i></p>
-            <p data-aq-dim><span>Instruction adherence</span><i></i></p>
-          </div>
-        </aside>
-      </div>
-    </div>
-  </article>
-
-  <!-- ══════════════ 10 · PROJECT 01 ══════════════ -->
-  <section class="scene proj proj--01" id="projects" data-scene data-bg="#101012" data-ink="#F0EFEC" data-locator="Project 01" data-locator-num="10" aria-labelledby="p1-h">
-    <header class="proj__head" data-track="p1Head">
-      <p class="proj__no">Project 01</p>
-      <h2 class="proj__title" id="p1-h">AI Code Debugging<br>Assistant</h2>
-      <ul class="chips chips--lg"><li>Python</li><li>OpenAI API</li><li>React</li><li>TypeScript</li><li>FastAPI</li></ul>
-    </header>
-
-    <div class="pipe" data-track="pipe">
-      <div class="pipe__stage">
-        <ol class="pipe__steps">
-          <li data-pipe-step>
-            <p class="pipe__k">Stack trace in</p>
-            <pre class="pipe__code" aria-label="Example stack trace, illustrative"><code>TypeError: cannot unpack non-sequence
-  at services/ingest.py:142
-  at pipeline/run.py:37</code></pre>
-          </li>
-          <li data-pipe-step>
-            <p class="pipe__k">Parse</p>
-            <p class="pipe__d">FastAPI endpoints read the trace, isolate the frame that matters and normalize it.</p>
-          </li>
-          <li data-pipe-step>
-            <p class="pipe__k">Classify</p>
-            <p class="pipe__d">An automated error classification engine powered by NLP assigns the failure a category.</p>
-            <p class="pipe__badge">Type error · unpacking</p>
-          </li>
-          <li data-pipe-step>
-            <p class="pipe__k">Suggest</p>
-            <p class="pipe__d">The OpenAI API is used to propose a fix, surfaced in React components written in TypeScript.</p>
-          </li>
-        </ol>
-
-        <div class="pipe__out" data-pipe-out>
-          <p class="pipe__out-n"><b data-count data-from="0" data-to="50" data-format="int">50</b><em>%</em></p>
-          <p class="pipe__out-l">less average debugging time in test environments</p>
-          <p class="pipe__out-s"><b data-count data-from="0" data-to="85" data-format="int">85</b>% code coverage — pytest and Jest, kept green in CI</p>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ══════════════ 11 · PROJECT 02 ══════════════ -->
-  <section class="scene proj proj--02" data-scene data-bg="#050506" data-ink="#E8E7E4" data-locator="Project 02" data-locator-num="11" aria-labelledby="p2-h">
-    <header class="proj__head" data-track="p2Head">
-      <p class="proj__no">Project 02</p>
-      <h2 class="proj__title" id="p2-h">Distributed Web<br>Vulnerability Scanner</h2>
-      <ul class="chips chips--lg"><li>Python</li><li>Node.js</li><li>Docker</li><li>MySQL</li><li>CI/CD</li></ul>
-    </header>
-
-    <div class="scan" data-track="scan">
-      <div class="scan__stage">
-        <div class="scan__meter">
-          <p class="scan__rate"><b data-count data-from="0" data-to="1000" data-format="int">1,000</b><em>+</em></p>
-          <p class="scan__rate-l">endpoints examined per minute</p>
-        </div>
-
-        <div class="scan__feed" aria-hidden="true">
-          <ol data-scan-feed></ol>
-          <div class="scan__sweep" data-scan-sweep></div>
-        </div>
-
-        <div class="scan__classes">
-          <p class="scan__classes-h">Detection classes</p>
-          <ul>
-            <li data-scan-class><span>SQL injection</span><i></i></li>
-            <li data-scan-class><span>Cross-site scripting</span><i></i></li>
-            <li data-scan-class><span>Cross-site request forgery</span><i></i></li>
-          </ul>
-          <p class="scan__note">
-            A Dockerized scanning platform in Python and Node.js, built into CI/CD pipelines, auto-generating
-            security reports. Results stored in MySQL with SQL scripts for aggregation and retrieval of
-            security metrics. Endpoint identifiers shown here are illustrative.
-          </p>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ══════════════ 12 · PROJECT 03 ══════════════ -->
-  <section class="scene proj proj--03" data-scene data-bg="#0B0C0D" data-ink="#EFEFEC" data-locator="Project 03" data-locator-num="12" aria-labelledby="p3-h">
-    <header class="proj__head" data-track="p3Head">
-      <p class="proj__no">Project 03</p>
-      <h2 class="proj__title" id="p3-h">Real-Time Trading<br>Dashboard</h2>
-      <ul class="chips chips--lg"><li>React</li><li>Node.js</li><li>WebSocket</li><li>Redis</li></ul>
-    </header>
-
-    <div class="tick" data-track="tick">
-      <div class="tick__stage">
-        <figure class="tick__chart">
-          <svg viewBox="0 0 900 340" preserveAspectRatio="none" role="img" aria-label="Illustrative market chart demonstrating the dashboard's streaming visualization. Not live market data.">
-            <defs>
-              <linearGradient id="tickFade" x1="0" y1="0" x2="0" y2="1">
-                <stop offset="0%" stop-color="var(--accent)" stop-opacity="0.26"></stop>
-                <stop offset="100%" stop-color="var(--accent)" stop-opacity="0"></stop>
-              </linearGradient>
-            </defs>
-            <path data-tick-area></path>
-            <path data-tick-line fill="none"></path>
-            <line data-tick-cursor y1="0" y2="340"></line>
-          </svg>
-          <figcaption>Illustrative data — this page is not connected to any market feed or trading system.</figcaption>
-        </figure>
-
-        <div class="tick__side">
-          <p class="tick__lat"><em>&lt;</em><b data-count data-from="380" data-to="100" data-format="int">100</b><em>ms</em></p>
-          <p class="tick__lat-l">latency for real-time market updates</p>
-          <ul class="tick__rows" data-tick-rows>
-            <li><span>Feed</span><b>WebSocket</b></li>
-            <li><span>Cache</span><b>Redis</b></li>
-            <li><span>Client</span><b>React</b></li>
-            <li><span>Service</span><b>Node.js</b></li>
-          </ul>
-          <p class="body body--sm">Real-time crypto trading analytics with live WebSocket market feeds and Redis caching, holding sub-100ms latency through an optimized data streaming architecture.</p>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ══════════════ 13 · GITHUB ══════════════ -->
-  <section class="scene gh" data-scene data-bg="#0D0D0F" data-ink="#EDECE9" data-locator="Open source" data-locator-num="13" aria-labelledby="gh-h">
-    <header class="gh__head">
-      <p class="eyebrow">Public work</p>
-      <h2 class="gh__title" id="gh-h">github.com/<span>brukcodes</span></h2>
-      <p class="gh__sub" data-gh-status>Loading public repository data from GitHub…</p>
-    </header>
-
-    <div class="gh__activity" data-track="ghAct">
-      <p class="gh__activity-h">Public repository activity <span data-gh-window></span></p>
-      <div class="gh__grid" data-gh-grid role="img" aria-label="Grid showing weeks in which public repositories received pushes"></div>
-      <p class="gh__legend"><span>Derived from the most recent push date of each public repository.</span><i data-gh-scale></i></p>
-    </div>
-
-    <ul class="gh__repos" data-gh-repos></ul>
-
-    <a class="gh__cta" href="https://github.com/brukcodes" target="_blank" rel="noopener noreferrer" data-magnetic>
-      <span>All repositories on GitHub</span>
-    </a>
-  </section>
-
-  <!-- ══════════════ 14 · TOOLKIT ══════════════ -->
-  <section class="scene kit" data-scene data-bg="#F5F4F0" data-ink="#111112" data-locator="Toolkit" data-locator-num="14" aria-labelledby="kit-h">
-    <header class="kit__head">
-      <p class="eyebrow">Working set</p>
-      <h2 class="kit__title" id="kit-h">The toolkit</h2>
-    </header>
-
-    <div class="kit__body">
-      <div class="kit__tabs" role="tablist" aria-label="Skill groups">
-        <button role="tab" id="kt-0" aria-controls="kp-0" aria-selected="true" class="kit__tab" data-kit-tab><span class="kit__tab-n">01</span><span>Languages</span></button>
-        <button role="tab" id="kt-1" aria-controls="kp-1" aria-selected="false" class="kit__tab" data-kit-tab tabindex="-1"><span class="kit__tab-n">02</span><span>Frontend</span></button>
-        <button role="tab" id="kt-2" aria-controls="kp-2" aria-selected="false" class="kit__tab" data-kit-tab tabindex="-1"><span class="kit__tab-n">03</span><span>Backend</span></button>
-        <button role="tab" id="kt-3" aria-controls="kp-3" aria-selected="false" class="kit__tab" data-kit-tab tabindex="-1"><span class="kit__tab-n">04</span><span>Data</span></button>
-        <button role="tab" id="kt-4" aria-controls="kp-4" aria-selected="false" class="kit__tab" data-kit-tab tabindex="-1"><span class="kit__tab-n">05</span><span>Cloud &amp; DevOps</span></button>
-        <button role="tab" id="kt-5" aria-controls="kp-5" aria-selected="false" class="kit__tab" data-kit-tab tabindex="-1"><span class="kit__tab-n">06</span><span>Tools &amp; Practices</span></button>
-        <button role="tab" id="kt-6" aria-controls="kp-6" aria-selected="false" class="kit__tab" data-kit-tab tabindex="-1"><span class="kit__tab-n">07</span><span>Core Competencies</span></button>
-      </div>
-
-      <div class="kit__panels">
-        <div role="tabpanel" id="kp-0" aria-labelledby="kt-0" class="kit__panel is-active" data-kit-panel>
-          <ul><li>JavaScript (ES6+)</li><li>TypeScript</li><li>Python</li><li>Java</li><li>SQL</li><li>Go</li></ul>
-        </div>
-        <div role="tabpanel" id="kp-1" aria-labelledby="kt-1" class="kit__panel" data-kit-panel hidden>
-          <ul><li>React.js</li><li>Next.js</li><li>HTML5</li><li>CSS3</li><li>TailwindCSS</li><li>Redux</li><li>Webpack</li><li>Angular</li></ul>
-        </div>
-        <div role="tabpanel" id="kp-2" aria-labelledby="kt-2" class="kit__panel" data-kit-panel hidden>
-          <ul><li>Node.js</li><li>Express.js</li><li>REST APIs</li><li>GraphQL</li><li>Microservices</li><li>PHP</li></ul>
-        </div>
-        <div role="tabpanel" id="kp-3" aria-labelledby="kt-3" class="kit__panel" data-kit-panel hidden>
-          <ul><li>PostgreSQL</li><li>MySQL</li><li>MongoDB</li><li>Redis</li><li>Database Optimization</li></ul>
-        </div>
-        <div role="tabpanel" id="kp-4" aria-labelledby="kt-4" class="kit__panel" data-kit-panel hidden>
-          <ul><li>AWS</li><li>Docker</li><li>Kubernetes</li><li>CI/CD</li><li>GitHub Actions</li><li>Infrastructure as Code</li></ul>
-        </div>
-        <div role="tabpanel" id="kp-5" aria-labelledby="kt-5" class="kit__panel" data-kit-panel hidden>
-          <ul><li>Git</li><li>Linux</li><li>Jest</li><li>Cypress</li><li>Postman</li><li>Agile/Scrum</li><li>Code Review</li><li>System Design</li></ul>
-        </div>
-        <div role="tabpanel" id="kp-6" aria-labelledby="kt-6" class="kit__panel" data-kit-panel hidden>
-          <ul><li>Microservices Architecture</li><li>API Design &amp; Development</li><li>Cloud Infrastructure</li><li>Distributed Systems</li><li>System Performance</li><li>Containerization</li><li>Secure Coding Practices</li><li>Optimization</li><li>Cross-functional Collaboration</li><li>Database Design</li></ul>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ══════════════ 15 · ABOUT ══════════════ -->
-  <section class="scene about" id="about" data-scene data-bg="#FCFBF8" data-ink="#0E0E0F" data-locator="About" data-locator-num="15" aria-labelledby="about-h">
-    <div class="about__grid" data-track="about">
-      <figure class="about__figure">
-        <picture>
-          <source srcset="assets/img/portrait-640.webp 640w, assets/img/portrait-1024.webp 1024w"
-                  sizes="(max-width: 860px) 92vw, 42vw" type="image/webp">
-          <img src="assets/img/portrait.jpg" alt="Bruk Getnet, photographed in a dark suit against a grey backdrop" width="682" height="1024" loading="lazy" decoding="async" data-about-img>
-        </picture>
-      </figure>
-
-      <div class="about__text">
-        <h2 class="about__h" id="about-h" data-reveal-lines><span>Bruk</span><span>Getnet</span></h2>
-        <p class="about__lede">
-          Full-stack developer with seven years of experience building web applications in JavaScript,
-          TypeScript, React, Node.js and relational databases — implementing front-end features, designing
-          back-end endpoints, and debugging across the stack, including performance tuning and CI/CD automation.
-        </p>
-        <dl class="about__facts">
-          <div><dt>Engineering</dt><dd>Real-time collaborative interfaces, containerized Node.js microservices, high-throughput APIs, performance tuning and deployment automation.</dd></div>
-          <div><dt>AI evaluation</dt><dd>Prompts, reference answers and rubrics for frontier models; response review for factual accuracy, reasoning quality, code correctness and instruction adherence; preference ranking and failure-pattern documentation.</dd></div>
-          <div><dt>Security</dt><dd>Secure coding practices, OAuth2 and JWT with role-based access control, and a distributed scanner built to find SQL injection, XSS and CSRF across web applications.</dd></div>
-          <div><dt>Education</dt><dd>Bachelor of Science, Computer Science.</dd></div>
-        </dl>
-        <p class="about__close">
-          Adapts quickly to new technologies and works well across product, design and research teams.
-        </p>
-      </div>
-    </div>
-  </section>
-
-  <!-- ══════════════ 16 · CONTACT ══════════════ -->
-  <section class="scene end" id="contact" data-scene data-bg="#060607" data-ink="#F4F3F1" data-locator="Contact" data-locator-num="16" aria-labelledby="end-h">
+  <!-- ══════════════ 06 · CONTACT ══════════════ -->
+  <section class="scene end" id="contact" data-scene data-bg="#060607" data-ink="#F4F3F1" data-locator="Contact" data-locator-num="06" aria-labelledby="end-h">
     <div class="end__track" data-track="end">
       <div class="end__stage">
         <h2 class="end__big" id="end-h">
@@ -844,11 +313,11 @@
 
         <div class="end__card">
           <p class="end__name">Bruk Getnet</p>
-          <ul class="end__roles"><li>Full-Stack Developer</li><li>Software Engineer</li><li>AI Data Specialist</li></ul>
+          <ul class="end__roles"><li>Senior Full-Stack Software Engineer</li><li>AI Data Specialist</li></ul>
           <ul class="end__links">
             <li><a href="mailto:brukgetnet906@gmail.com" data-magnetic><span class="end__k">Email</span><span class="end__v">brukgetnet906@gmail.com</span></a></li>
             <li><a href="https://linkedin.com/in/bruk-getnet" target="_blank" rel="noopener noreferrer" data-magnetic><span class="end__k">LinkedIn</span><span class="end__v">in/bruk-getnet</span></a></li>
-            <li><a href="https://github.com/brukcodes" target="_blank" rel="noopener noreferrer" data-magnetic><span class="end__k">GitHub</span><span class="end__v">github.com/brukcodes</span></a></li>
+            <li><a href="https://github.com/brukgetnet" target="_blank" rel="noopener noreferrer" data-magnetic><span class="end__k">GitHub</span><span class="end__v">github.com/brukgetnet</span></a></li>
           </ul>
         </div>
 
@@ -870,8 +339,7 @@
 
 <script src="assets/js/engine.js" defer></script>
 <script src="assets/js/scenes.js" defer></script>
-<script src="assets/js/work.js" defer></script>
-<script src="assets/js/github.js" defer></script>
+<script src="assets/js/bids.js" defer></script>
 <script src="assets/js/ui.js" defer></script>
 </body>
 </html>

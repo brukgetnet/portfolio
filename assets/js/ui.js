@@ -1,6 +1,6 @@
 /* ============================================================
    BRUK GETNET — chrome
-   Navigation · progress · locator · cursor · toolkit · reveals
+   Navigation · progress · locator · cursor · experience · reveals
    ============================================================ */
 
 (function () {
@@ -42,6 +42,10 @@
     measure();
     window.addEventListener('resize', function () { setTimeout(measure, 160); });
     if (document.fonts && document.fonts.ready) document.fonts.ready.then(measure);
+    /* opening a role changes the height of the page: re-read every position */
+    if ('ResizeObserver' in window) {
+      new ResizeObserver(function () { measure(); BG.remeasure(); }).observe(q('#top'));
+    }
 
     var lastScene = -1;
     var lastLink = null;
@@ -108,41 +112,23 @@
     document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && open) { set(false); btn.focus(); } });
   })();
 
-  /* ── toolkit ───────────────────────────────────────────────────────── */
-  (function toolkit() {
-    var tabs = qa('[data-kit-tab]');
-    var panels = qa('[data-kit-panel]');
-    if (!tabs.length) return;
+  /* ── experience: timeline fill, and one control for every role ──────── */
+  (function experience() {
+    var list = q('[data-roles]');
+    var all = q('[data-roles-all]');
+    if (!list) return;
 
-    function select(i, focus) {
-      tabs.forEach(function (t, j) {
-        var on = i === j;
-        t.setAttribute('aria-selected', on ? 'true' : 'false');
-        t.tabIndex = on ? 0 : -1;
-        panels[j].hidden = !on;
-        panels[j].classList.toggle('is-active', on);
-        if (on) {
-          /* restart the item cascade so each group arrives, rather than appears */
-          panels[j].classList.remove('is-active');
-          void panels[j].offsetWidth;
-          panels[j].classList.add('is-active');
-        }
-      });
-      if (focus) tabs[i].focus();
-    }
+    BG.inView(list, function () { list.classList.add('is-in'); });
 
-    tabs.forEach(function (t, i) {
-      t.addEventListener('click', function () { select(i); });
-      t.addEventListener('keydown', function (e) {
-        var k = e.key, n = null;
-        if (k === 'ArrowDown' || k === 'ArrowRight') n = (i + 1) % tabs.length;
-        if (k === 'ArrowUp' || k === 'ArrowLeft') n = (i - 1 + tabs.length) % tabs.length;
-        if (k === 'Home') n = 0;
-        if (k === 'End') n = tabs.length - 1;
-        if (n !== null) { e.preventDefault(); select(n, true); }
-      });
+    var roles = qa('details', list);
+    function allOpen() { return roles.every(function (d) { return d.open; }); }
+    function label() { all.textContent = allOpen() ? 'Collapse all' : 'Expand all'; }
+    all.hidden = false;
+    all.addEventListener('click', function () {
+      var open = !allOpen();
+      roles.forEach(function (d) { d.open = open; });
     });
-    select(0);
+    roles.forEach(function (d) { d.addEventListener('toggle', label); });
   })();
 
   /* ── cursor: a hairline ring that reacts to intent, never leads ─────── */
@@ -159,7 +145,7 @@
       x = e.clientX; y = e.clientY;
       if (!active) { active = true; cx = x; cy = y; dot.classList.add('is-on'); }
 
-      var t = e.target.closest('a, button, [data-magnetic], [data-cursor-label]');
+      var t = e.target.closest('a, button, summary, [data-magnetic], [data-cursor-label]');
       var text = t && t.getAttribute('data-cursor-label');
       dot.classList.toggle('is-link', !!t && !text);
       dot.classList.toggle('is-label', !!text);

@@ -221,8 +221,9 @@ window.BG = (function () {
   function splitLines(el) {
     if (el.dataset.linesDone) return el.querySelectorAll('.ln > i');
     var parts = [];
-    var kids = el.children.length ? Array.prototype.slice.call(el.children) : null;
-    if (kids && kids.length) {
+    /* a <br> separates lines, it is not a line itself */
+    var kids = Array.prototype.filter.call(el.children, function (k) { return k.tagName !== 'BR'; });
+    if (kids.length) {
       kids.forEach(function (k) { parts.push(k.innerHTML); });
     } else {
       parts = el.innerHTML.split(/<br\s*\/?>/i);
@@ -232,36 +233,6 @@ window.BG = (function () {
     }).join('');
     el.dataset.linesDone = '1';
     return el.querySelectorAll('.ln > i');
-  }
-
-  var fmt = {
-    int: function (v) { return Math.round(v).toLocaleString('en-US'); },
-    dec1: function (v) { return v.toFixed(1); }
-  };
-
-  /* Numbers that answer to scroll position rather than to a timer. */
-  function counters(root, progress, curve) {
-    var list = root.__counters;
-    if (!list) {
-      list = root.__counters = Array.prototype.map.call(
-        root.querySelectorAll('[data-count]'),
-        function (n) {
-          return {
-            n: n,
-            from: parseFloat(n.dataset.from),
-            to: parseFloat(n.dataset.to),
-            f: fmt[n.dataset.format] || fmt.int,
-            last: null
-          };
-        }
-      );
-    }
-    var t = (curve || ease.outQuint)(clamp01(progress));
-    for (var i = 0; i < list.length; i++) {
-      var c = list[i];
-      var s = c.f(lerp(c.from, c.to, t));
-      if (s !== c.last) { c.last = s; c.n.textContent = s; }
-    }
   }
 
   function inView(el, cb, margin) {
@@ -282,7 +253,7 @@ window.BG = (function () {
   return {
     add: add, onFrame: onFrame, request: request,
     span: span, clamp: clamp, clamp01: clamp01, lerp: lerp, ease: ease,
-    splitChars: splitChars, splitLines: splitLines, counters: counters,
+    splitChars: splitChars, splitLines: splitLines,
     inView: inView, q: q, qa: qa, track: track,
     reduced: reduced,
     get vh() { return vh; },
