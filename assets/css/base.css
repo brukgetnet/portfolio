@@ -339,63 +339,6 @@ html.rm .cursor { display: none !important; }
   color: var(--ink-40);
 }
 
-.body { font-size: var(--t-body); color: var(--ink-60); max-width: 42ch; }
-.body--sm { font-size: var(--t-sm); }
-.body code {
-  font-family: var(--font-mono);
-  font-size: 0.86em;
-  color: var(--ink-80);
-  border-bottom: 1px solid var(--line);
-}
-
-.h-mid {
-  font-family: var(--font-display);
-  font-size: var(--t-mid);
-  font-weight: 500;
-  font-stretch: 94%;
-  line-height: 1.02;
-  letter-spacing: -0.035em;
-}
-
-.chips { display: flex; flex-wrap: wrap; gap: 0.45rem 1.15rem; }
-.chips li {
-  font-family: var(--font-mono);
-  font-size: var(--t-mono);
-  letter-spacing: 0.06em;
-  color: var(--ink-40);
-  position: relative;
-}
-.chips li + li::before {
-  content: '';
-  position: absolute; left: -0.62rem; top: 0.42em;
-  width: 3px; height: 3px;
-  background: var(--line);
-  border-radius: 50%;
-}
-.chips--lg li { font-size: var(--t-xs); color: var(--ink-60); letter-spacing: 0.04em; }
-
-.tag {
-  font-family: var(--font-mono);
-  font-size: 0.62rem;
-  letter-spacing: 0.1em;
-  text-transform: uppercase;
-  color: var(--accent);
-  border: 1px solid color-mix(in oklab, var(--accent) 34%, transparent);
-  padding: 0.24em 0.55em;
-  border-radius: 100px;
-  white-space: nowrap;
-}
-
-/* numerals: one consistent treatment for every figure on the site */
-.num, .stmt__num b, .growth__big b, .fig__n b, .gauge__val b,
-.record__grid dt b, .scan__rate b, .tick__lat b, .pipe__out-n b, .modern__pct b {
-  font-family: var(--font-display);
-  font-weight: 600;
-  font-stretch: 86%;
-  letter-spacing: -0.045em;
-  font-variant-numeric: tabular-nums;
-}
-
 /* split text primitives */
 [data-split] { display: inline-block; }
 .ch { display: inline-block; will-change: transform; }
@@ -413,5 +356,4 @@ html.js.rm [data-reveal-lines] .ln > i { transform: none; }
   .nav__name { display: none; }
   .nav__right { order: 3; }
   .locator__label { display: none; }
-  .body { max-width: none; }
 }
